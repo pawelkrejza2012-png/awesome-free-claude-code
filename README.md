@@ -15,6 +15,7 @@ A curated list of free methods, alternative API endpoints, and local setups to r
 
 * **[Ollama](https://ollama.com)** - Run powerful coding models (DeepSeek-Coder, Llama3, Codegemma) directly on your own GPU/CPU hardware.
 * **[LM Studio](https://lmstudio.ai)** - A desktop application to discover, download, and run local LLMs with a built-in local server setup.
+* **[Alook](https://alook.ai/claude-group-chat)** - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents. Share local Claude Code, Codex, and OpenCode sessions with teammates and steer them from phone or web with $0 per-seat pricing.
 
 ---
 
